@@ -1,0 +1,51 @@
+{
+  "task": "autocomplete",
+  "lang": "wo",
+  "arch": "bi_gru",
+  "arch_label": "Bidirectional GRU",
+  "context_len": 10,
+  "hyperparameters": {
+    "emb_dim": 50,
+    "units": 128,
+    "n_layers": 2,
+    "dropout": 0.2,
+    "learning_rate": 0.002017216104543761,
+    "batch_size": 128,
+    "optimizer": "rmsprop"
+  },
+  "min_freq": 2,
+  "seed": 42,
+  "data": {
+    "source": "galsenai/french-wolof-translation, colonne wolof",
+    "quick_mode": false,
+    "sentences_train": 12285,
+    "sentences_val": 1592,
+    "sentences_test": 1558,
+    "split": {
+      "docs_initial": 17696,
+      "docs_empty": 0,
+      "docs_duplicates_removed": 1384,
+      "docs_train": 13050,
+      "docs_val": 1631,
+      "docs_test": 1631,
+      "mode": "random",
+      "sentences_train": 12285,
+      "sentences_val": 1592,
+      "sentences_test": 1558,
+      "val_sentences_removed_as_seen": 4,
+      "test_sentences_removed_as_seen": 6,
+      "overlap_sentences": {
+        "train&val": 0,
+        "train&test": 0,
+        "val&test": 0
+      }
+    }
+  },
+  "vocab_size": 9640,
+  "versions": {
+    "python": "3.13.18",
+    "keras": "3.15.1",
+    "numpy": "2.4.6",
+    "tensorflow": "2.22.0"
+  }
+}

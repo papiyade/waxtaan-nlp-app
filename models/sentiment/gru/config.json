@@ -1,0 +1,38 @@
+{
+  "task": "sentiment",
+  "arch": "gru",
+  "arch_label": "GRU",
+  "maxlen": 34,
+  "clean_strategy": "standard_neg",
+  "threshold": 0.5,
+  "labels": {
+    "0": "négatif",
+    "1": "positif"
+  },
+  "hyperparameters": {
+    "emb_dim": 100,
+    "units": 64,
+    "n_layers": 2,
+    "dropout": 0.3,
+    "learning_rate": 0.0007045621018948484,
+    "batch_size": 128,
+    "optimizer": "rmsprop"
+  },
+  "vocab_max_size": 20000,
+  "min_freq": 2,
+  "seed": 42,
+  "data": {
+    "source": "french_tweets_sample1.csv",
+    "quick_mode": false,
+    "n_train": 156244,
+    "n_val": 19530,
+    "n_test": 19531
+  },
+  "vocab_size": 20000,
+  "versions": {
+    "python": "3.13.18",
+    "keras": "3.15.1",
+    "numpy": "2.4.6",
+    "tensorflow": "2.22.0"
+  }
+}

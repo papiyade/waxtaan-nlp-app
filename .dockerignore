@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.git/
+data/
+notebooks/
+tests/
+reports/
+README_HUGGINGFACE_SPACE.md

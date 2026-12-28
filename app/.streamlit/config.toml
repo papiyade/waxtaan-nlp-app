@@ -1,0 +1,10 @@
+[theme]
+base="light"
+primaryColor="#6A58E0"
+backgroundColor="#F7F7FA"
+secondaryBackgroundColor="#FFFFFF"
+textColor="#25243A"
+[theme.sidebar]
+backgroundColor="#202033"
+secondaryBackgroundColor="#2D2D45"
+textColor="#EEEDF6"

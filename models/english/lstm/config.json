@@ -1,0 +1,51 @@
+{
+  "task": "autocomplete",
+  "lang": "en",
+  "arch": "lstm",
+  "arch_label": "LSTM",
+  "context_len": 30,
+  "hyperparameters": {
+    "emb_dim": 50,
+    "units": 128,
+    "n_layers": 2,
+    "dropout": 0.2,
+    "learning_rate": 0.002017216104543761,
+    "batch_size": 128,
+    "optimizer": "rmsprop"
+  },
+  "min_freq": 1,
+  "seed": 42,
+  "data": {
+    "source": "next_word_predictor.txt (cours DL 8)",
+    "quick_mode": false,
+    "sentences_train": 2270,
+    "sentences_val": 271,
+    "sentences_test": 251,
+    "split": {
+      "docs_initial": 1547,
+      "docs_empty": 0,
+      "docs_duplicates_removed": 23,
+      "docs_train": 1219,
+      "docs_val": 152,
+      "docs_test": 153,
+      "mode": "random",
+      "sentences_train": 2270,
+      "sentences_val": 271,
+      "sentences_test": 251,
+      "val_sentences_removed_as_seen": 8,
+      "test_sentences_removed_as_seen": 9,
+      "overlap_sentences": {
+        "train&val": 0,
+        "train&test": 0,
+        "val&test": 0
+      }
+    }
+  },
+  "vocab_size": 4589,
+  "versions": {
+    "python": "3.13.18",
+    "keras": "3.15.1",
+    "numpy": "2.4.6",
+    "tensorflow": "2.22.0"
+  }
+}

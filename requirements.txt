@@ -1,0 +1,15 @@
+﻿# Waxtaan — dépendances de production
+# Environnement de référence : Python 3.13
+
+streamlit==1.68.0
+tensorflow-cpu==2.22.0
+keras==3.16.0
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+scipy==1.18.1
+matplotlib==3.11.2
+huggingface-hub==2.8.0
+
+# Installer également le paquet NLPKit depuis src/
+-e .

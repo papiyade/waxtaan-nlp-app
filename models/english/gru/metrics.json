@@ -1,0 +1,45 @@
+{
+  "validation": {
+    "n_examples": 3256,
+    "loss": 5.0245389786055785,
+    "perplexity": 152.10011853771059,
+    "unk_target_rate": 0.06971744471744468,
+    "top1": 0.2328009828009828,
+    "top3": 0.3498157248157248,
+    "top5": 0.40325552825552824,
+    "loss_known": 4.638357067341785,
+    "perplexity_known": 103.3743708614504,
+    "top1_known": 0.2502476064707824,
+    "top3_known": 0.37603169362826017,
+    "top5_known": 0.4334763948497854
+  },
+  "test": {
+    "n_examples": 3208,
+    "loss": 4.991186755092905,
+    "perplexity": 147.11090455727776,
+    "unk_target_rate": 0.0785536159600998,
+    "top1": 0.24002493765586036,
+    "top3": 0.3584788029925187,
+    "top5": 0.40928927680798005,
+    "loss_known": 4.5594451647344165,
+    "perplexity_known": 95.53046145424179,
+    "top1_known": 0.2604871447902571,
+    "top3_known": 0.38903924221921515,
+    "top5_known": 0.44418132611637345
+  },
+  "baseline_bigram": {
+    "lambda": 0.6,
+    "loss": 5.104596703348132,
+    "perplexity": 164.7776028739083,
+    "perplexity_known": 97.20812473219881
+  },
+  "training": {
+    "epochs_run": 21,
+    "best_epoch": 18,
+    "monitor": "val_loss",
+    "best_val_loss": 5.024538516998291,
+    "train_seconds": 60.5,
+    "n_params": 2040119,
+    "batch_size": 256
+  }
+}
